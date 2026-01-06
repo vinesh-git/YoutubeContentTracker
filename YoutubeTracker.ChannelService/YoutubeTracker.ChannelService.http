@@ -1,0 +1,6 @@
+@YoutubeTracker.ChannelService_HostAddress = http://localhost:5057
+
+GET {{YoutubeTracker.ChannelService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

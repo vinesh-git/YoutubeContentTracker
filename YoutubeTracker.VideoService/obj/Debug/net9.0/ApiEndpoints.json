@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "YoutubeTracker.ChannelService.Controllers.ChannelController",
+    "Method": "Get",
+    "RelativePath": "api/Channel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YoutubeTracker.ChannelService.Controllers.ChannelController",
+    "Method": "Post",
+    "RelativePath": "api/Channel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "channel",
+        "Type": "YoutubeTracker.ChannelService.Models.Channel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YoutubeTracker.ChannelService.Controllers.ChannelController",
+    "Method": "Get",
+    "RelativePath": "api/Channel/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YoutubeTracker.VideoService.Controllers.VideosController",
+    "Method": "Get",
+    "RelativePath": "api/Videos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YoutubeTracker.VideoService.Controllers.VideosController",
+    "Method": "Add",
+    "RelativePath": "api/Videos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "videoObj",
+        "Type": "YoutubeTracker.VideoService.Dtos.VideoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YoutubeTracker.VideoService.Controllers.VideosController",
+    "Method": "GetById",
+    "RelativePath": "api/Videos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

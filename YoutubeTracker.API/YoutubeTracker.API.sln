@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeTracker.AuthService", "..\YoutubeTracker.AuthService\YoutubeTracker.AuthService.csproj", "{92BD2A1F-BE1F-487E-8A50-3F89A257E93D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeTracker.ChannelService", "..\YoutubeTracker.ChannelService\YoutubeTracker.ChannelService.csproj", "{A7ABBEBA-7E8F-4692-A8AF-10F60C5E62B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeTracker.VideoService", "..\YoutubeTracker.VideoService\YoutubeTracker.VideoService.csproj", "{9A6D377A-58D1-4490-AD4B-24EDB2C67C98}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		Docker-compose.yml = Docker-compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{92BD2A1F-BE1F-487E-8A50-3F89A257E93D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92BD2A1F-BE1F-487E-8A50-3F89A257E93D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92BD2A1F-BE1F-487E-8A50-3F89A257E93D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92BD2A1F-BE1F-487E-8A50-3F89A257E93D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7ABBEBA-7E8F-4692-A8AF-10F60C5E62B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7ABBEBA-7E8F-4692-A8AF-10F60C5E62B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7ABBEBA-7E8F-4692-A8AF-10F60C5E62B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7ABBEBA-7E8F-4692-A8AF-10F60C5E62B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A6D377A-58D1-4490-AD4B-24EDB2C67C98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A6D377A-58D1-4490-AD4B-24EDB2C67C98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A6D377A-58D1-4490-AD4B-24EDB2C67C98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A6D377A-58D1-4490-AD4B-24EDB2C67C98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7CAB355B-A6DE-4DE8-9E9E-4943D8CFD95C}
+	EndGlobalSection
+EndGlobal

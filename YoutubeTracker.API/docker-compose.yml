@@ -1,0 +1,64 @@
+version: "3.9"
+
+services:
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "Admin@12345"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sql_data:/var/opt/mssql
+
+  redis:
+    image: redis:7-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
+
+  authservice:
+    container_name: authservice
+    build:
+      context: ..
+      dockerfile: YoutubeTracker.AuthService/Dockerfile
+    ports:
+      - "5001:8080"
+    depends_on:
+      - sqlserver
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Con: "Server=sqlserver;Database=AuthDB;User Id=sa;Password=Admin@12345;TrustServerCertificate=True"
+
+  channelservice:
+    container_name: channelservice
+    build:
+      context: ..
+      dockerfile: YoutubeTracker.ChannelService/Dockerfile
+    ports:
+      - "5002:8080"
+    depends_on:
+      - sqlserver
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Con: "Server=sqlserver;Database=ChannelDB;User Id=sa;Password=Admin@12345;TrustServerCertificate=True"
+      ConnectionStrings__redis : "redis:6379"
+
+  videoservice:
+    container_name: videoservice
+    build:
+      context: ..
+      dockerfile: YoutubeTracker.VideoService/Dockerfile
+    ports:
+      - "5003:8080"
+    depends_on:
+      - sqlserver
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Con: "Server=sqlserver;Database=VideoDB;User Id=sa;Password=Admin@12345;TrustServerCertificate=True"
+      ConnectionStrings__redis : "redis:6379"
+
+volumes:
+  sql_data:
